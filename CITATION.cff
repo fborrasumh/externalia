@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas esta aplicación, cítala así."
+title: "ExternalIA"
+type: software
+version: 1.0.0
+date-released: "2026-12-17"
+license: MIT
+url: "https://fborrasumh.github.io/externalia/"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "del Campo Gomis"
+    given-names: "Francisco José"
+    orcid: "https://orcid.org/0000-0003-2302-5473"
+    affiliation: "Universidad Miguel Hernández de Elche"

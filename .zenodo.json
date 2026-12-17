@@ -1,0 +1,15 @@
+{
+ "title": "ExternalIA",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "license": "mit-license",
+ "access_right": "open",
+ "language": "spa",
+ "description": "<p>Laboratorio de economía y política ambiental para la asignatura 1578 (Grado en Ciencias Ambientales, Universidad Miguel Hernández de Elche). Simuladores, problemas con datos propios corregidos por código, test, simulacro con las reglas de la guía docente y panel del profesorado protegido con contraseña, que descifra las entregas del alumnado, vuelve a corregirlas y propone una nota que confirma el docente. Aplicación web de un solo fichero en español, inglés y portugués.</p>",
+ "creators": [
+  {"name": "Borrás Rocher, Fernando", "affiliation": "Universidad Miguel Hernández de Elche", "orcid": "0000-0002-5519-4573"},
+  {"name": "del Campo Gomis, Francisco José", "affiliation": "Universidad Miguel Hernández de Elche", "orcid": "0000-0003-2302-5473"}
+ ],
+ "keywords": ["economía ambiental", "política ambiental", "docencia universitaria", "evaluación", "simulación"],
+ "related_identifiers": [{"identifier": "https://github.com/fborrasumh/externalia", "relation": "isSupplementTo", "scheme": "url"}]
+}

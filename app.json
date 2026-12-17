@@ -1,0 +1,64 @@
+{
+  "slug": "externalia",
+  "name": "ExternalIA",
+  "tagline": "Laboratorio de economía y política ambiental",
+  "description": "App docente de economía y política ambiental: simuladores, problemas con datos propios, test, simulacro y panel del profesorado con entregas cifradas.",
+  "eyebrow": "Economía y Política Ambiental · Universidad Miguel Hernández de Elche",
+  "h1": "Lo que el mercado no paga, *calculado por ti*",
+  "lede": "Mueve mercados, impuestos y permisos de emisión, resuelve problemas con tus propios datos y ensaya el examen. Los cálculos los hace el código, sin clave de IA. Al terminar, entregas tu actividad cifrada y solo tu profesor puede abrirla.",
+  "logo_icon": "leaf",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "i18n": {
+    "en": {
+      "title": "ExternalIA · Environmental economics and policy lab",
+      "eyebrow": "Environmental Economics and Policy · Miguel Hernández University of Elche",
+      "h1": "What the market does not pay for, *worked out by you*",
+      "lede": "Move markets, taxes and emission permits, solve problems with your own data and rehearse the exam. The code does the calculations, with no AI key. When you finish, you hand in your activity encrypted and only your teacher can open it."
+    },
+    "pt": {
+      "title": "ExternalIA · Laboratório de economia e política ambiental",
+      "eyebrow": "Economia e Política Ambiental · Universidade Miguel Hernández de Elche",
+      "h1": "O que o mercado não paga, *calculado por si*",
+      "lede": "Mexa em mercados, impostos e licenças de emissão, resolva problemas com os seus próprios dados e ensaie o exame. Os cálculos são feitos pelo código, sem chave de IA. No fim, entrega a sua atividade cifrada e só o seu professor a pode abrir."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco José del Campo Gomis",
+      "given": "Francisco José",
+      "family": "del Campo Gomis",
+      "initials": "FC",
+      "orcid": "0000-0003-2302-5473",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "idea_credit": "Construida a partir de la Guía Docente 2026-2027 de la asignatura 1578, Economía y Política Ambiental (UMH).",
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "nucleo.js",
+    "cripto.js",
+    "ui1.js",
+    "ui2.js",
+    "profe.js"
+  ]
+}
