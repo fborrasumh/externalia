@@ -4,6 +4,8 @@ Laboratorio de economía y política ambiental para la asignatura 1578 (Grado en
 
 **Usar la app:** https://fborrasumh.github.io/externalia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25371123.svg)](https://doi.org/10.5281/zenodo.25371123)
+
 ## Para el alumnado
 
 - **Laboratorio:** cinco simuladores (mercado, externalidad e impuesto pigouviano, permisos negociables, coste de viaje y descuento). Primero se predice y después se busca la solución.
@@ -56,7 +58,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F. y del Campo Gomis, F. J. (2026). *ExternalIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F. y del Campo Gomis, F. J. (2026). *ExternalIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.25371123
 
 ## Licencia
 
