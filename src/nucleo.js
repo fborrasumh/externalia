@@ -163,6 +163,9 @@ const cadenaOk = ev => { let p = APP; for (const e of ev) { if (huella(p, e) !==
 
 /* ══ EVALUACIÓN DE UNA ENTREGA ══ */
 const itemDe = id => BANCO.find(x => x.id === id);
+const temaDe = t => TEMAS.find(x => x.id === t), nTema = t => +t.slice(1);
+/* acierto por tema: proporción de preguntas acertadas en su último intento entre las practicadas */
+const porTema = ev => { const ult = {}; ev.filter(e => e.k === 't').forEach(e => { ult[e.id] = e.ok; }); return TEMAS.map(t => { const ids = Object.keys(ult).filter(id => id.startsWith(t.id + '_')); return {t, n: ids.length, p: ids.length ? ids.filter(id => ult[id]).length / ids.length : 0, total: BANCO.filter(x => x.tema === t.id).length}; }); };
 /* vuelve a corregir una respuesta desde cero; null si no se reconoce */
 function recorrige(e) {
   try {
@@ -172,7 +175,7 @@ function recorrige(e) {
     if (e.k === 'x') return notaExamen(e.sem, e.r || {}).total;
   } catch {} return null;
 }
-const CRIT0 = {w: {t: 25, g: 35, l: 15, x: 25, e: 0}, objT: 8, objG: 2};
+const CRIT0 = {w: {t: 25, g: 35, l: 15, x: 25, e: 0}, objT: 40, objG: 2};
 /* Nota propuesta, transparente y reproducible (0-10 en cada parte):
    test: preguntas cuya última respuesta es correcta / objetivo por unidad · problemas: aciertos en las últimas «objG» variantes distintas de cada tipo
    laboratorio: retos superados / 5 · simulacro: el mejor, sobre 5 · programa: solo si el docente lo puntúa */

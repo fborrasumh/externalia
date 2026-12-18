@@ -78,3 +78,5 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,s
 .card .actions .btn{min-height:44px}.card .actions .btn-sm{min-height:36px}
 .fa-chip.aviso{margin:0;border:0}
 label.ex-file,label.drop{margin:0}
+
+.ex-chipt{background:#fff;color:var(--c);box-shadow:inset 0 0 0 1.5px var(--c)}.ex-filtro{margin:0 0 12px}.ex-filtro select{max-width:100%;font:500 15px var(--texto);padding:8px 10px;border:1px solid #9aa7b4;border-radius:10px;background:#fff;color:var(--tinta);min-height:44px}.ex-avisoes{font-size:13.5px;color:var(--acero);margin:0 0 12px}.ex-tema h4{font-size:16.5px;margin:18px 0 6px;color:var(--tinta)}.ex-tema p,.ex-tema li{line-height:1.6}.ex-tst{margin-top:16px;font-weight:600}.ex-h3{margin:22px 0 10px;font-size:18px}

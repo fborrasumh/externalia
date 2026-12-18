@@ -1,6 +1,6 @@
 /* ══ ExternalIA · interfaz (1/2): estado, inicio, laboratorio, problemas y test ══ */
 const STEPS = ['Inicio', 'Laboratorio', 'Problemas', 'Test', 'Simulacro', 'Programa electoral', 'Progreso y entrega'];
-const HUBS = ['Fórmulas y fundamentos', 'Panel del profesorado'];
+const HUBS = ['Temas y fórmulas', 'Panel del profesorado'];
 const NAV = [['Empezar', 'Todo funciona sin clave de IA.'], ['Siguiente: problemas', 'Predice antes de mover el control.'], ['Siguiente: test', 'Cada intento trae datos nuevos.'], ['Siguiente: simulacro', 'Las preguntas falladas vuelven antes.'], ['Siguiente: programa', 'Misma estructura y penalización que el examen.'], ['Siguiente: progreso', 'La IA no escribe tu programa.'], ['Volver al inicio', 'Entrega tu actividad cifrada desde aquí.']];
 const RENDER = {0: pintaInicio, 1: pintaLab, 2: pintaProb, 3: pintaTest, 4: pintaSim, 5: pintaProg, 6: pintaFin, 7: pintaForm, 8: pintaProfe};
 const GLOS = [
@@ -12,8 +12,8 @@ const GLOS = [
   ['Contenido en borrador', 'Las preguntas y los problemas son una propuesta pendiente de revisión por el profesorado. No son preguntas de examen.'],
   ['Privacidad', 'Tu actividad y tu clave de IA se guardan solo en este navegador. Nada se envía solo: tú descargas el fichero y lo entregas.']
 ];
-const VER = '1.0.0', vacioProg = () => ({lema: '', med: [], ens: []});
-let S = {aid: uid('a') + uid(), al: {n: '', id: ''}, clase: null, ev: [], est: {}, lab: {id: 'mer', st: {}}, pb: null, pt: null, sim: null, prog: vacioProg(), calc: null};
+const VER = '1.1.0', vacioProg = () => ({lema: '', med: [], ens: []});
+let S = {aid: uid('a') + uid(), al: {n: '', id: ''}, clase: null, ev: [], est: {}, lab: {id: 'mer', st: {}}, pb: null, pt: null, ft: null, sim: null, prog: vacioProg(), calc: null};
 const ahora = () => Date.now(), semNueva = () => Math.random().toString(36).slice(2, 8);
 function pon(id, h) { const a = document.activeElement, f = a && a.id; $(id).innerHTML = h; if (f && document.activeElement !== a && $(f)) $(f).focus({preventScroll: true}); }
 const reg = e => { const x = anade(S.ev, {t: ahora(), ...e}); guarda(); return x; };
@@ -21,6 +21,7 @@ const pct = x => num(x * 100, 0) + ' %';
 const uni = u => UNIDADES[u - 1];
 const chipU = u => `<span class="ex-chip" style="--c:${uni(u).c}">${esc(T('Unidad', 'Unit', 'Unidade'))} ${u}</span>`;
 const kpi = (n, v, s = '', c = '') => `<div class="ex-kpi ${c}"><span>${esc(n)}</span><b>${v}</b>${s ? `<small>${esc(s)}</small>` : ''}</div>`;
+const avisoEs = () => LANG === 'es' ? '' : `<p class="ex-avisoes">${esc(T('', 'The topic notes and the question bank are in Spanish, the language of the course.', 'Os apontamentos dos temas e o banco de perguntas estão em espanhol, a língua da unidade curricular.'))}</p>`;
 const barra = (n, v, tx, c) => `<div class="ex-b"><span>${esc(n)}</span><span class="ex-bar" aria-hidden="true"><i style="width:${Math.round(Math.max(0, Math.min(1, v)) * 100)}%;background:${c}"></i></span><b>${esc(tx)}</b></div>`;
 const btn = (id, tx, ic = '', cls = 'btn-ghost', at = '') => `<button class="btn ${cls}" id="${id}" type="button"${at}>${ic ? ico(ic) : ''}${esc(tx)}</button>`;
 const fb = (ok, h) => `<div class="${ok ? 'ex-ok' : 'ex-mal'}" role="status"><b>${ok ? '✓ ' + esc(T('Correcto.', 'Correct.', 'Correto.')) : '✕ ' + esc(T('No es correcto.', 'Not correct.', 'Não está correto.'))}</b> ${h}</div>`;
@@ -133,12 +134,15 @@ function pintaProb() {
 }
 
 /* ══ 3 · TEST ══ */
-function nuevoTest() { const e = elige(BANCO.map(x => ({id: x.id, u: x.u})), S.est, S.ev, ahora()); S.pt = {id: e.x.id, por: e.por, sem: semNueva(), r: null, c: null, hecho: false, t0: ahora()}; guarda(); }
+const poolTest = () => BANCO.filter(x => !S.ft || x.tema === S.ft).map(x => ({id: x.id, u: x.u}));
+const chipT = t => `<span class="ex-chip ex-chipt" style="--c:${uni(temaDe(t).u).c}">${esc(T('Tema', 'Topic', 'Tema'))} ${nTema(t)} · ${esc(temaDe(t).t)}</span>`;
+function nuevoTest() { const e = elige(poolTest(), S.est, S.ev, ahora()); S.pt = {id: e.x.id, por: e.por, sem: semNueva(), r: null, c: null, hecho: false, t0: ahora()}; guarda(); }
 const opsHtml = (tx, sem, sel, hecho, pre = 'op') => `<div class="ex-ops" role="group" aria-label="${esc(T('Opciones', 'Options', 'Opções'))}">${baraja(tx.length, sem).map((i, n) => `<button type="button" class="ex-op${hecho ? i === 0 ? ' ok' : i === sel ? ' mal' : '' : ''}" id="${pre}${n}" data-o="${i}" aria-pressed="${sel === i}"${hecho ? ' disabled' : ''}><b>${'ABCD'[n]}</b><span>${esc(tx[i])}${hecho && i === 0 ? ` <em>${esc(T('correcta', 'correct', 'correta'))}</em>` : ''}</span></button>`).join('')}</div>`;
 function pintaTest() {
-  if (!S.pt) nuevoTest(); const p = S.pt, x = itemDe(p.id), ok = p.r === 0;
-  pon('ptBox', `<div class="card"><div class="ex-ih">${chipU(x.u)}<span class="ex-por">${esc(PORQ(p.por))}</span></div><p class="ex-enun">${esc(L(x.q))}</p>${opsHtml(x.o.map(L), p.sem + x.id, p.r, p.hecho)}
+  if (!S.pt || !itemDe(S.pt.id)) nuevoTest(); const p = S.pt, x = itemDe(p.id), ok = p.r === 0;
+  pon('ptBox', `<div class="ex-in ex-filtro"><label class="ex-lbl" for="ptTema">${esc(T('Practicar', 'Practise', 'Praticar'))}</label><select id="ptTema"><option value="">${esc(T('Todos los temas (la app elige)', 'All topics (the app chooses)', 'Todos os temas (a app escolhe)'))}</option>${TEMAS.map(t => `<option value="${t.id}"${S.ft === t.id ? ' selected' : ''}>${esc(T('Tema', 'Topic', 'Tema'))} ${nTema(t.id)} · ${esc(t.t)}</option>`).join('')}</select></div>${avisoEs()}<div class="card"><div class="ex-ih">${chipU(x.u)}${chipT(x.tema)}<span class="ex-por">${esc(PORQ(p.por))}</span></div><p class="ex-enun">${esc(L(x.q))}</p>${opsHtml(x.o.map(L), p.sem + x.id, p.r, p.hecho)}
     ${p.hecho ? `${fb(ok, esc(L(x.x)))}<div class="actions">${btn('ptSig', T('Siguiente pregunta', 'Next question', 'Pergunta seguinte'), 'right', 'btn-primary')}</div>` : `${confHtml(p.c, 'ct')}<div class="actions">${btn('ptOk', T('Comprobar', 'Check', 'Verificar'), 'check', 'btn-primary', p.r !== null && p.c ? '' : ' disabled')}</div><p class="help">${esc(T('Decir lo seguro que estás, antes de ver la respuesta, te ayuda a saber qué repasar.', 'Saying how sure you are before seeing the answer helps you know what to review.', 'Dizer quão seguro está, antes de ver a resposta, ajuda-o a saber o que rever.'))}</p>`}</div>`);
+  $('ptTema').onchange = e => { S.ft = e.target.value || null; if (!p.hecho) nuevoTest(); guarda(); pintaTest(); };
   if (p.hecho) { $('ptSig').onclick = () => { nuevoTest(); pintaTest(); $('op0').focus(); }; return; }
   $$('#ptBox [data-o]').forEach(b => b.onclick = () => { p.r = +b.dataset.o; guarda(); pintaTest(); }); $$('#ptBox [data-c]').forEach(b => b.onclick = () => { p.c = +b.dataset.c; guarda(); pintaTest(); });
   $('ptOk').onclick = () => { p.hecho = true; S.est[p.id] = repasa(S.est[p.id], ok, ahora()); reg({k: 't', id: p.id, u: x.u, r: p.r, c: p.c, ms: ahora() - p.t0, ok}); pintaTest(); $('ptSig').focus(); };

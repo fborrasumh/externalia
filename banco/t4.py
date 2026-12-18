@@ -1,0 +1,267 @@
+from base import C, N
+# Tema 4 · Conceptos básicos de economía ambiental (50)
+
+C('Un río recibe los vertidos de una ciudad y, a la vez, se usa para pesca deportiva y abastecimiento. ¿Qué idea ilustra mejor el caso?',
+  'Las funciones del medio ambiente compiten: usarlo como sumidero reduce su valor como proveedor de recursos y servicios',
+  'Un río solo cumple la función de receptor de residuos',
+  'Las funciones ambientales son independientes entre sí',
+  'La pesca deportiva no tiene valor económico',
+  'Las cuatro funciones (recursos, sumidero, servicios, soporte vital) son escasas y rivales entre sí.')
+C('¿Qué diferencia principal hay entre economía ambiental y economía ecológica?',
+  'La ecológica considera la economía un subsistema de la biosfera con límites físicos; la ambiental trata los problemas como fallos de mercado a corregir',
+  'La ambiental estudia la naturaleza y la ecológica, solo las empresas',
+  'La ecológica rechaza cualquier uso de los precios',
+  'La ambiental defiende la contaminación cero',
+  'Ambas se solapan, pero difieren en la escala, la sustituibilidad y el papel de la valoración monetaria.')
+C('Un país agota sus reservas de gas e invierte todos los ingresos en educación e infraestructuras, de modo que su capital total no baja. ¿Qué tipo de sostenibilidad cumple?',
+  'Sostenibilidad débil', 'Sostenibilidad fuerte', 'Las dos', 'Ninguna',
+  'Cumple la regla de Hartwick: mantiene el capital total sustituyendo capital natural por otros capitales. La fuerte exigiría conservar el capital natural crítico.')
+C('¿Qué supuesto clave separa la sostenibilidad débil de la fuerte?',
+  'Si el capital natural es sustituible por capital manufacturado y humano',
+  'Si se usan precios de mercado',
+  'Si la población crece o no',
+  'Si los recursos son renovables',
+  'La débil admite sustituir; la fuerte sostiene que hay capital natural crítico sin sustituto.')
+C('Según la sostenibilidad fuerte, ¿qué ejemplo sería capital natural crítico?',
+  'La capa de ozono estratosférica',
+  'Un yacimiento de cobre con sustitutos',
+  'Una plantación de eucalipto para papel',
+  'Una reserva de petróleo',
+  'Sus funciones (protección frente a la radiación UV) no tienen sustituto tecnológico viable.')
+N('Una pesquería sigue un crecimiento logístico G = rS(1 − S/K) con r = 0,4 y capacidad de carga K = 1000 t. ¿Cuál es el rendimiento máximo sostenible?',
+  '100 t al año', '400 t al año', '200 t al año', '250 t al año',
+  'El máximo de G está en S = K/2 = 500: G = 0,4 · 500 · 0,5 = 100 t.', 0.4 * 1000 / 4)
+C('Con acceso libre a una pesquería, ¿dónde se sitúa el esfuerzo pesquero a largo plazo?',
+  'Donde el ingreso total iguala el coste total: la renta del recurso se disipa',
+  'En el rendimiento máximo sostenible',
+  'En el óptimo económico, donde la renta es máxima',
+  'Donde la población se extingue siempre',
+  'Mientras haya beneficio, entran barcos; el equilibrio de acceso libre tiene beneficio cero y más esfuerzo que el óptimo.')
+C('¿Por qué el óptimo económico estático de una pesquería requiere menos esfuerzo que el rendimiento máximo sostenible?',
+  'Porque el pescado adicional cerca del máximo cuesta más esfuerzo del que aporta en ingresos',
+  'Porque los pescadores prefieren pescar poco',
+  'Porque el precio del pescado baja con la captura',
+  'No es así: siempre coinciden',
+  'El óptimo iguala ingreso marginal y coste marginal del esfuerzo; en el RMS el ingreso marginal es cero.')
+N('El precio de un mineral, neto de costes de extracción (renta de escasez), es hoy de 50 €/t. Según la regla de Hotelling, con un tipo de interés del 4 %, ¿cuál será dentro de dos años?',
+  '54,08 €/t', '54,00 €/t', '52,16 €/t', '50,00 €/t',
+  'La renta crece al tipo de interés: 50 · 1,04² = 54,08.', 50 * 1.04 ** 2)
+C('¿Qué indica la regla de Hotelling sobre un recurso no renovable?',
+  'Que, en un mercado eficiente, la renta de escasez crece al ritmo del tipo de interés',
+  'Que el precio del recurso permanece constante',
+  'Que el recurso debe extraerse lo antes posible',
+  'Que el precio baja a medida que se agota',
+  'El propietario es indiferente entre extraer hoy o mañana si la renta crece al tipo de interés.')
+C('¿Por qué los precios reales de muchos recursos no renovables no han crecido como predice Hotelling?',
+  'Por descubrimientos de nuevas reservas, mejoras tecnológicas y sustitutos',
+  'Porque la regla de Hotelling es una ley física',
+  'Porque los tipos de interés han sido siempre cero',
+  'Porque se han agotado antes de lo previsto',
+  'Las reservas cambian con la tecnología y los precios; la escasez económica no es solo física.')
+C('¿Qué diferencia hay entre reservas y recursos de un mineral?',
+  'Las reservas son la parte conocida y rentable de extraer con la tecnología y los precios actuales',
+  'Las reservas son la cantidad física total en la Tierra',
+  'Los recursos son solo lo ya extraído',
+  'No hay diferencia',
+  'Las reservas cambian con los precios y la tecnología; por eso los años de reservas no miden el agotamiento físico.')
+C('Un país con renta creciente reduce sus emisiones de SO₂ pero aumenta las de CO₂. ¿Qué indica sobre la curva de Kuznets ambiental?',
+  'Puede cumplirse para algunos contaminantes locales y no para otros globales',
+  'La curva de Kuznets es falsa para todos los contaminantes',
+  'La curva se cumple siempre',
+  'El país está en la parte ascendente de la curva para ambos',
+  'El SO₂ tiene efectos locales visibles que generan demanda de regulación; el CO₂ es global y sus daños recaen en otros.')
+C('¿Qué explicación alternativa puede tener una curva de Kuznets observada en países ricos?',
+  'El traslado de la producción contaminante a otros países (fugas o desplazamiento)',
+  'Que los países ricos consumen menos',
+  'Que los países pobres tienen tecnología más limpia',
+  'Que la contaminación desaparece con la renta de forma automática',
+  'Si se miden las emisiones de la producción y no del consumo, una mejora puede ser importación de bienes intensivos en contaminación.')
+N('Según la identidad I = P × A × T, si la población crece un 10 %, la renta per cápita un 20 % y el impacto por unidad de renta cae un 25 %, ¿cómo cambia el impacto total?',
+  'Baja un 1 %', 'Sube un 5 %', 'Baja un 25 %', 'No cambia',
+  '1,10 × 1,20 × 0,75 = 0,99: el impacto baja un 1 %. La mejora tecnológica casi se compensa con el crecimiento.', (1 - 1.1 * 1.2 * 0.75) * 100)
+N('¿Cuánto debe reducirse el impacto por unidad de renta (T) para que el impacto total no cambie si la población crece un 5 % y la renta per cápita un 15 %?',
+  'Un 17,2 %', 'Un 20 %', 'Un 10 %', 'Un 15 %',
+  'T debe multiplicarse por 1/(1,05 · 1,15) = 0,828: reducción del 17,2 %.', (1 - 1 / (1.05 * 1.15)) * 100)
+C('Una mejora de eficiencia reduce un 30 % el consumo de combustible por kilómetro, pero los conductores recorren un 10 % más. ¿Qué es esto?',
+  'Un efecto rebote parcial: se ahorra menos combustible del previsto',
+  'Una paradoja de Jevons: el consumo total sube',
+  'Un efecto renta negativo',
+  'Un fallo de mercado por externalidad positiva',
+  'Ahorro real: 1 − 0,7 · 1,1 = 23 %, frente al 30 % esperado. Si el consumo total subiera, sería la paradoja de Jevons.')
+N('La eficiencia de los motores mejora un 30 % (consumo por km × 0,7) y los kilómetros recorridos aumentan un 10 %. ¿Cuánto cae el consumo total de combustible?',
+  '23 %', '30 %', '20 %', '40 %',
+  '0,7 · 1,1 = 0,77: el consumo cae un 23 %.', (1 - 0.7 * 1.1) * 100)
+N('Siguiendo el caso anterior (ahorro esperado del 30 % y real del 23 %), ¿qué porcentaje del ahorro esperado se ha perdido por el efecto rebote?',
+  '23,3 %', '7,0 %', '10,0 %', '30,0 %',
+  'Rebote = (30 − 23)/30 ≈ 23,3 % del ahorro potencial.', (30 - 23) / 30 * 100)
+C('¿Qué establece la paradoja de Jevons?',
+  'Que una mayor eficiencia en el uso de un recurso puede aumentar su consumo total',
+  'Que el consumo de un recurso baja siempre con la eficiencia',
+  'Que los recursos renovables se agotan antes que los no renovables',
+  'Que la renta y la contaminación tienen forma de U invertida',
+  'Jevons observó que el carbón se consumía más tras mejorar las máquinas de vapor: el servicio se abarata y se usa más.')
+C('Según las reglas de Daly, ¿cuál de estas prácticas es sostenible?',
+  'Extraer madera de un bosque por debajo de su tasa de crecimiento',
+  'Verter contaminantes por encima de la capacidad de asimilación de un río si se paga una tasa',
+  'Agotar un acuífero fósil sin desarrollar sustitutos',
+  'Pescar al rendimiento máximo con una población por debajo de la mitad de la capacidad de carga',
+  'Los renovables se usan por debajo de su regeneración y los vertidos, por debajo de la capacidad de asimilación.')
+C('¿Qué propone el informe Brundtland (1987)?',
+  'Un desarrollo que satisfaga las necesidades presentes sin comprometer las de las generaciones futuras',
+  'Detener el crecimiento económico mundial',
+  'Prohibir la explotación de recursos no renovables',
+  'Valorar todos los recursos a precios de mercado',
+  'Es la definición más citada de desarrollo sostenible; deja abierta la forma de lograrlo.')
+C('¿Qué crítica hace la economía ecológica al análisis coste-beneficio convencional?',
+  'Que la inconmensurabilidad de valores y los límites físicos no siempre se pueden reducir a dinero',
+  'Que no usa la tasa de descuento',
+  'Que solo considera los costes ambientales',
+  'Que ignora los precios de mercado',
+  'Propone complementar con indicadores físicos (huella, flujos de materiales) y análisis multicriterio.')
+C('¿Qué mide la huella ecológica?',
+  'La superficie productiva necesaria para sostener un consumo y absorber sus residuos',
+  'Las emisiones de CO₂ de un país',
+  'El valor monetario de los recursos naturales',
+  'El número de especies amenazadas',
+  'Se expresa en hectáreas globales y se compara con la biocapacidad disponible.')
+C('Un acuífero se recarga 20 hm³ al año y se extraen 35 hm³. ¿Qué tipo de uso es?',
+  'Minería del agua: se usa un recurso renovable como si fuera no renovable',
+  'Uso sostenible, porque el agua se recarga',
+  'Uso óptimo, porque se aprovecha al máximo',
+  'Uso de un bien público puro',
+  'Extraer por encima de la recarga reduce el stock, como en un recurso no renovable.')
+C('¿Qué afirmación sobre los recursos renovables es correcta?',
+  'Pueden agotarse si se explotan por encima de su tasa de regeneración',
+  'Nunca pueden agotarse',
+  'Su precio sigue siempre la regla de Hotelling',
+  'No tienen coste de oportunidad',
+  'Pesquerías colapsadas y acuíferos sobreexplotados muestran que «renovable» no es «inagotable».')
+C('¿Cuál de estos es un recurso de flujo, no de stock?',
+  'La radiación solar', 'El petróleo', 'Un banco de pesca', 'Un acuífero fósil',
+  'Su uso hoy no reduce su disponibilidad futura.')
+C('¿Qué relación hay entre la escala de la economía y el medio ambiente según la economía ecológica?',
+  'Hay una escala máxima compatible con los límites biofísicos, que la eficiencia no basta para respetar',
+  'La escala no importa si los precios son correctos',
+  'Una economía mayor siempre contamina menos',
+  'La escala depende solo de la población',
+  'Daly distingue eficiencia, distribución y escala: un mercado eficiente puede tener una escala insostenible.')
+C('¿Qué es el capital natural?',
+  'El stock de recursos y ecosistemas que generan bienes y servicios',
+  'El dinero invertido en empresas ambientales',
+  'La maquinaria agrícola y forestal',
+  'Los parques nacionales de propiedad pública',
+  'Incluye bosques, suelos, acuíferos, biodiversidad o la atmósfera; su flujo de servicios sostiene la economía.')
+C('Un municipio tala un bosque y con los ingresos construye un polideportivo. Según la contabilidad nacional tradicional, ¿qué se registra?',
+  'El aumento de producción y de capital construido, sin restar la pérdida de capital natural',
+  'Una pérdida de capital natural igual al valor de la madera',
+  'Un resultado neutro',
+  'Una disminución del PIB',
+  'Por eso se proponen cuentas satélite y medidas de riqueza total.')
+C('¿Qué mide la riqueza inclusiva (o total) de un país?',
+  'La suma del capital manufacturado, humano y natural',
+  'El PIB acumulado',
+  'Solo el capital financiero',
+  'Las reservas de divisas',
+  'Una riqueza inclusiva decreciente indica una trayectoria no sostenible aunque el PIB crezca.')
+C('¿Qué afirmación sobre la capacidad de asimilación es correcta?',
+  'Es limitada: superada, los contaminantes se acumulan y el daño crece',
+  'Es infinita para los contaminantes orgánicos',
+  'Es igual para todos los contaminantes',
+  'No depende del ecosistema',
+  'Un río asimila cierta carga orgánica; por encima, el oxígeno cae y se dañan los ecosistemas.')
+C('¿Qué diferencia hay entre contaminantes de fondo (stock) y de flujo?',
+  'Los de fondo se acumulan en el medio; los de flujo se disipan rápidamente',
+  'Los de fondo son siempre locales',
+  'Los de flujo son siempre globales',
+  'No hay diferencia económica',
+  'El CO₂ o los metales pesados se acumulan: el daño depende del stock y las decisiones de hoy afectan al futuro.')
+C('¿Por qué los contaminantes que se acumulan complican la política ambiental?',
+  'Porque el daño depende de emisiones pasadas y reducirlas hoy tiene efectos lentos',
+  'Porque no causan daños',
+  'Porque desaparecen al cabo de unos días',
+  'Porque solo afectan a una generación',
+  'Hay inercia: la reducción de hoy evita daños futuros y el horizonte temporal cobra importancia.')
+C('¿Qué enfoque defiende la economía circular?',
+  'Mantener los materiales en uso el mayor tiempo posible y reducir la extracción y los residuos',
+  'Aumentar la producción para reciclar más',
+  'Sustituir toda la energía por nuclear',
+  'Prohibir los productos desechables por ley en todos los casos',
+  'Prioriza reducir, reutilizar, reparar y reciclar, aunque la segunda ley de la termodinámica impide cerrar del todo el círculo.')
+C('Según la segunda ley de la termodinámica, ¿qué límite tiene el reciclaje?',
+  'No se puede recuperar toda la materia dispersa: el reciclaje completo es imposible y consume energía',
+  'Ninguno: todo puede reciclarse indefinidamente',
+  'Solo se pueden reciclar metales',
+  'El reciclaje crea materia nueva',
+  'Los materiales se degradan y dispersan; recuperar requiere energía y nunca es total.')
+C('¿Qué es el desacoplamiento absoluto?',
+  'Que el impacto ambiental disminuya mientras el PIB crece',
+  'Que el impacto crezca menos que el PIB',
+  'Que el PIB baje mientras el impacto crece',
+  'Que ambos crezcan al mismo ritmo',
+  'El desacoplamiento relativo (menos impacto por unidad de PIB) es común; el absoluto, menos.')
+N('El PIB de un país crece un 3 % y sus emisiones por unidad de PIB bajan un 2 %. ¿Cómo cambian las emisiones totales?',
+  'Suben un 0,94 %', 'Bajan un 2 %', 'Suben un 3 %', 'Bajan un 1 %',
+  '1,03 · 0,98 = 1,0094: desacoplamiento relativo, pero no absoluto.', (1.03 * 0.98 - 1) * 100)
+C('¿Qué indica que un país reduzca sus emisiones territoriales y aumenten las de su consumo?',
+  'Que importa más bienes intensivos en emisiones producidos en otros países',
+  'Que su desacoplamiento es absoluto',
+  'Que sus emisiones de consumo se calcularon mal',
+  'Que ha reducido su consumo',
+  'Las emisiones de consumo incluyen las incorporadas en las importaciones.')
+C('¿Qué aporta el enfoque de servicios ecosistémicos?',
+  'Identifica los beneficios que las personas obtienen de los ecosistemas para tenerlos en cuenta en las decisiones',
+  'Sustituye la protección legal de los espacios',
+  'Pone precio de mercado a todos los ecosistemas',
+  'Solo considera la producción de alimentos',
+  'Clasifica servicios de abastecimiento, regulación, culturales y de soporte.')
+C('La polinización de cultivos por insectos silvestres es un servicio ecosistémico de:',
+  'Regulación', 'Abastecimiento', 'Culturales', 'Ninguno, porque no tiene precio',
+  'Regula procesos de los que dependen otros bienes; su valor aparece en la producción agrícola.')
+C('¿Qué relación hay entre biodiversidad y economía?',
+  'La biodiversidad sostiene servicios ecosistémicos y aporta resiliencia frente a perturbaciones',
+  'La biodiversidad solo tiene valor estético',
+  'La biodiversidad compite siempre con el crecimiento',
+  'No hay relación',
+  'Ecosistemas diversos resisten mejor plagas y cambios; su pérdida reduce opciones futuras.')
+C('¿Qué se entiende por «umbral» o punto de inflexión ecológico?',
+  'Un nivel de presión a partir del cual el ecosistema cambia de estado de forma brusca y difícil de revertir',
+  'El nivel óptimo de contaminación',
+  'El precio máximo de un recurso',
+  'El límite legal de emisión',
+  'Los umbrales justifican la precaución: el daño marginal puede dispararse cerca de ellos.')
+C('¿Por qué los umbrales ecológicos dificultan el análisis marginal?',
+  'Porque cerca del umbral el daño marginal crece de golpe y pequeños errores tienen efectos enormes',
+  'Porque no existen en la práctica',
+  'Porque el coste marginal de reducir es cero',
+  'Porque eliminan la necesidad de valorar',
+  'Con daños no lineales, conviene mantener márgenes de seguridad.')
+C('¿Qué propone el concepto de «límites planetarios»?',
+  'Un espacio seguro de operación para la humanidad definido por procesos del sistema Tierra',
+  'Un límite al crecimiento de la población',
+  'Un precio máximo para el carbono',
+  'Un sistema de permisos de emisión global',
+  'Cambio climático, biodiversidad, ciclos de nitrógeno y fósforo, entre otros; varios ya se han sobrepasado.')
+C('¿Qué ventaja tiene el capital natural renovable frente al no renovable desde el punto de vista de la sostenibilidad?',
+  'Puede proporcionar servicios indefinidamente si se respeta su tasa de regeneración',
+  'Nunca requiere gestión',
+  'Su valor económico es siempre mayor',
+  'No puede sobreexplotarse',
+  'Bien gestionado es una fuente permanente; mal gestionado, se agota igual.')
+C('¿Qué indica una biocapacidad inferior a la huella ecológica de un país?',
+  'Que está en déficit ecológico: usa más de lo que sus ecosistemas regeneran o importa capacidad de otros',
+  'Que es sostenible',
+  'Que tiene mucha superficie forestal',
+  'Que su PIB es bajo',
+  'El déficit se cubre importando o sobreexplotando su capital natural.')
+C('¿Qué afirmación sobre la tecnología y el medio ambiente es más precisa?',
+  'Puede reducir el impacto por unidad, pero el impacto total depende también de la escala y del rebote',
+  'Siempre resuelve los problemas ambientales',
+  'Siempre los empeora',
+  'No influye en el impacto ambiental',
+  'La identidad IPAT y el efecto rebote recuerdan que la eficiencia no garantiza menos impacto total.')
+C('Un país aumenta su PIB mientras agota sus reservas de petróleo y pierde suelo fértil. ¿Qué indicador corrige mejor la imagen de bienestar que da el PIB?',
+  'El ahorro genuino (ahorro neto ajustado), que descuenta el agotamiento de recursos y los daños ambientales',
+  'El PIB per cápita',
+  'La tasa de crecimiento del PIB real',
+  'El índice de precios de consumo',
+  'Si el ahorro genuino es negativo, la riqueza total (incluido el capital natural) disminuye aunque el PIB crezca.')

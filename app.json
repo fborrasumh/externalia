@@ -55,6 +55,8 @@
   ],
   "app_js": [
     "curriculum.js",
+    "temas.js",
+    "banco.js",
     "nucleo.js",
     "cripto.js",
     "ui1.js",

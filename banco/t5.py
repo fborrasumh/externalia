@@ -1,0 +1,316 @@
+from base import C, N
+# Tema 5 · Los fallos de los mercados en el medioambiente (60)
+
+N('Una industria tiene demanda P = 100 − Q y coste marginal privado CMgP = 20 + Q. Cada unidad causa un daño externo constante de 10 €. ¿Cuál es la cantidad socialmente óptima?',
+  '35', '40', '30', '45',
+  'Coste marginal social = 30 + Q. Igualando a la demanda: 100 − Q = 30 + Q → Q = 35. El mercado produce 40.', 35)
+N('Con P = 100 − Q, CMgP = 20 + Q y daño externo de 10 € por unidad, ¿cuánto vale la pérdida de eficiencia del mercado sin regular?',
+  '25', '50', '400', '12,5',
+  'El mercado produce 40 y el óptimo es 35. Triángulo: ½ · 10 · 5 = 25.', 0.5 * 10 * 5)
+N('Demanda P = 100 − Q, CMgP = 20 + Q y coste externo marginal CMgE = 0,5Q. ¿Cuál es la cantidad óptima?',
+  '32', '40', '35', '26,7',
+  'CMgS = 20 + 1,5Q. Igualando: 100 − Q = 20 + 1,5Q → Q = 32.', 80 / 2.5)
+N('Con P = 100 − Q, CMgP = 20 + Q y CMgE = 0,5Q, ¿cuánto vale el impuesto pigouviano por unidad?',
+  '16', '20', '10', '8',
+  'Es el coste externo marginal en el óptimo: 0,5 · 32 = 16.', 0.5 * 32)
+N('Con P = 100 − Q, CMgP = 20 + Q y CMgE = 0,5Q, ¿cuál es la pérdida de eficiencia del equilibrio de mercado?',
+  '80', '160', '64', '40',
+  'Mercado: Q = 40, donde CMgS = 80 y la demanda vale 60 (diferencia 20). En el óptimo (32) la diferencia es 0. Triángulo: ½ · 8 · 20 = 80.', 0.5 * 8 * 20)
+C('Con una externalidad negativa de producción, ¿qué ocurre con el precio de mercado respecto al óptimo social?',
+  'Es demasiado bajo, porque no incluye el coste que soportan terceros',
+  'Es demasiado alto',
+  'Coincide con el óptimo',
+  'Es demasiado alto si la demanda es inelástica',
+  'Los consumidores pagan solo el coste privado; el coste social completo es mayor.')
+C('Un apicultor cuyas abejas polinizan los frutales vecinos sin cobrar. ¿Qué tipo de externalidad genera y qué hace el mercado?',
+  'Positiva: el mercado ofrece menos colmenas de las socialmente óptimas',
+  'Negativa: el mercado ofrece demasiadas colmenas',
+  'Positiva: el mercado ofrece demasiadas colmenas',
+  'No es una externalidad, porque no hay daño',
+  'Parte del beneficio va a terceros que no pagan; el apicultor decide comparando solo su beneficio privado.')
+C('Una nueva urbanización eleva los precios de la vivienda en la zona y perjudica a los inquilinos. ¿Es una externalidad que justifique corrección pigouviana?',
+  'No: es una externalidad pecuniaria que actúa a través de los precios, no un fallo de mercado',
+  'Sí: es una externalidad negativa de consumo',
+  'Sí: es una externalidad negativa de producción',
+  'No: es un bien público',
+  'Las externalidades pecuniarias redistribuyen renta mediante precios, pero no generan ineficiencia en sí mismas.')
+C('¿Por qué el nivel óptimo de contaminación no suele ser cero?',
+  'Porque reducir las últimas unidades cuesta más que el daño que evitan',
+  'Porque la contaminación no causa daños',
+  'Porque las empresas tienen derecho a contaminar',
+  'Porque la tecnología no permite reducir',
+  'El óptimo iguala daño marginal y coste marginal de reducción. Solo es cero si el daño marginal es muy alto incluso con pocas emisiones.')
+N('El daño marginal de unas emisiones es DMg = 2E y el coste marginal de reducirlas es CMgR = 60 − E, donde E son las emisiones. ¿Cuál es el nivel eficiente de emisiones?',
+  '20', '30', '60', '15',
+  '2E = 60 − E → E = 20. A partir de ahí reducir cuesta más que el daño evitado.', 20)
+C('¿Cuándo sería eficiente prohibir completamente una sustancia contaminante?',
+  'Cuando su daño marginal supera al coste marginal de reducción incluso en la última unidad',
+  'Cuando la sustancia es de origen químico',
+  'Cuando hay empresas que pueden pagar la reducción',
+  'Nunca es eficiente',
+  'Con daños graves desde la primera unidad (como algunos persistentes y tóxicos), el óptimo es emisión cero.')
+C('¿Qué dos características definen un bien público puro?',
+  'No rivalidad y no exclusión', 'Rivalidad y no exclusión', 'Gratuidad y propiedad pública', 'No rivalidad y exclusión',
+  'Rivalidad sin exclusión define un recurso común; exclusión sin rivalidad, un bien de club.')
+C('¿Cómo se obtiene la curva de beneficio marginal social de un bien público?',
+  'Sumando verticalmente las disposiciones a pagar de todos, porque todos disfrutan la misma cantidad',
+  'Sumando horizontalmente las demandas individuales',
+  'Tomando la demanda del individuo que más valora el bien',
+  'Multiplicando la demanda media por el número de personas solo si son iguales',
+  'En un bien privado cada uno consume distinta cantidad (suma horizontal); en uno público, la misma cantidad (suma vertical).')
+N('Dos vecinos valoran la limpieza de un río: P₁ = 50 − Q y P₂ = 30 − Q. El coste marginal de limpiar es 40. ¿Cuál es la cantidad eficiente?',
+  '20', '10', '40', '5',
+  'Suma vertical: 80 − 2Q = 40 → Q = 20 (con P₂ = 10 > 0).', 20)
+N('En el caso anterior (P₁ = 50 − Q, P₂ = 30 − Q, coste 40), si cada vecino decide por su cuenta, ¿cuánto se limpia?',
+  '10', '20', '0', '40',
+  'Solo el vecino 1 tiene DAP superior a 40 en algún tramo: 50 − Q = 40 → Q = 10. El vecino 2 se comporta como polizón.', 10)
+C('¿Qué es el problema del polizón (free rider)?',
+  'Que cada uno prefiere que paguen otros, porque no puede ser excluido del beneficio',
+  'Que los consumidores pagan demasiado por los bienes públicos',
+  'Que las empresas contaminan sin permiso',
+  'Que el Estado no cobra impuestos',
+  'Al no poder excluir, nadie tiene incentivo a revelar su valoración ni a pagar: se provee de menos.')
+C('¿Cuál de estos es un recurso de propiedad común (acceso libre)?',
+  'Un banco de pesca en aguas internacionales sin regulación',
+  'La defensa nacional',
+  'Un parque natural con entrada de pago y aforo',
+  'Un coche particular',
+  'Es rival (lo que pesca uno no lo pesca otro) y no excluible (no se puede impedir el acceso).')
+C('¿Qué es un bien de club?',
+  'No rival (hasta la congestión) y excluible',
+  'Rival y no excluible',
+  'Rival y excluible',
+  'No rival y no excluible',
+  'Por ejemplo, un parque natural con entrada o una red de fibra: se puede excluir y no se agota con un usuario más.')
+C('¿Por qué se produce la tragedia de los comunes?',
+  'Cada usuario se queda con todo el beneficio de su uso y reparte el coste del agotamiento entre todos',
+  'Los usuarios desconocen que el recurso es limitado',
+  'El recurso es no rival',
+  'El Estado fija precios demasiado bajos',
+  'Es una externalidad entre usuarios: nadie internaliza el efecto de su extracción sobre los demás.')
+C('¿Qué aportó Elinor Ostrom al estudio de los recursos comunes?',
+  'Mostró que muchas comunidades los gestionan con éxito mediante reglas propias, sin privatización ni Estado',
+  'Demostró que la tragedia de los comunes es inevitable',
+  'Propuso privatizar todos los recursos naturales',
+  'Diseñó el primer mercado de permisos de emisión',
+  'Ejemplos como el Tribunal de las Aguas de Valencia: reglas claras, vigilancia, sanciones graduales y participación.')
+N('Un lago tiene acceso libre. Con n barcos, la captura total es 20n − n² toneladas. Cada tonelada vale 1000 € y cada barco cuesta 4000 €. ¿Cuántos barcos faenan en el equilibrio de acceso libre?',
+  '16', '8', '10', '20',
+  'Entran barcos mientras la captura media por barco (20 − n) supere el coste: 1000(20 − n) = 4000 → n = 16.', 16)
+N('En el lago anterior (captura 20n − n², precio 1000 €/t, coste 4000 € por barco), ¿cuál es el número de barcos que maximiza el beneficio total?',
+  '8', '16', '10', '4',
+  'Se iguala la captura marginal al coste: 1000(20 − 2n) = 4000 → n = 8.', 8)
+N('¿Cuánto beneficio total se pierde en el lago con acceso libre (16 barcos) frente al óptimo (8 barcos)?',
+  '64.000 €', '32.000 €', '0 €', '128.000 €',
+  'Óptimo: 1000 · (160 − 64) − 32.000 = 64.000 €. Con acceso libre el beneficio es 1000 · (320 − 256) − 64.000 = 0. Se disipa toda la renta.', 1000 * (160 - 64) - 32000)
+C('¿Qué condiciones exige el teorema de Coase para que la negociación privada sea eficiente?',
+  'Derechos de propiedad bien definidos y costes de transacción bajos',
+  'Que el Estado fije un impuesto',
+  'Que la víctima tenga los derechos',
+  'Que haya muchos afectados',
+  'Con esas condiciones, las partes acuerdan la solución eficiente sea quien sea el titular inicial del derecho.')
+C('Una fábrica gana 500 € al día contaminando un río. Instalar un filtro cuesta 300 € al día y el daño a una piscifactoría es de 800 € al día. Si la fábrica tiene derecho a contaminar y negociar es barato, ¿qué ocurre?',
+  'La piscifactoría paga a la fábrica entre 300 y 800 € para que instale el filtro',
+  'La fábrica sigue contaminando, porque tiene el derecho',
+  'La fábrica cierra',
+  'La fábrica paga 800 € a la piscifactoría',
+  'Filtrar (300) es más barato que el daño (800): se filtra. El derecho decide quién paga, no el resultado.')
+C('En el caso anterior, si la piscifactoría tiene derecho a agua limpia, ¿qué ocurre?',
+  'La fábrica instala el filtro y lo paga ella',
+  'La fábrica paga 800 € al día a la piscifactoría',
+  'La fábrica cierra',
+  'La piscifactoría instala el filtro',
+  'La fábrica prefiere pagar 300 por el filtro antes que 800 de compensación. El resultado eficiente es el mismo.')
+C('¿Por qué el teorema de Coase no resuelve el cambio climático?',
+  'Hay miles de millones de afectados, daños futuros y costes de negociación enormes',
+  'Porque no hay derechos de propiedad sobre nada',
+  'Porque el clima es un bien privado',
+  'Porque las emisiones no causan daños',
+  'Con tantos afectados, incluidas generaciones futuras, negociar es imposible y aparece el polizón.')
+C('¿Qué cambia según a quién se asigne el derecho en el teorema de Coase?',
+  'El reparto de la renta entre las partes, no el resultado eficiente (sin efectos renta)',
+  'El nivel de contaminación final',
+  'La eficiencia del resultado',
+  'Nada',
+  'El titular del derecho recibe el pago; la cantidad eficiente es la misma.')
+C('Unos agricultores usan agua de un acuífero compartido. ¿Por qué el precio que pagan por bombear no refleja la escasez?',
+  'Solo pagan la energía de bombeo, no el coste que imponen a los demás al bajar el nivel',
+  'Porque el agua es un bien público puro',
+  'Porque la demanda de agua es perfectamente elástica',
+  'Porque el Estado subvenciona la energía',
+  'Hay una externalidad de stock: bajar el nivel encarece el bombeo de todos y reduce el agua futura.')
+C('¿Qué tipo de fallo de mercado aparece cuando un consumidor no puede saber si un producto es realmente ecológico?',
+  'Información asimétrica', 'Externalidad positiva', 'Bien público', 'Monopolio natural',
+  'El vendedor sabe más que el comprador; sin certificación creíble, aparecen el engaño y la selección adversa.')
+C('¿Qué ocurre en un mercado con selección adversa en productos ecológicos?',
+  'Los compradores pagan un precio medio y los productores realmente ecológicos, más caros, pueden abandonar',
+  'Solo quedan productos ecológicos',
+  'Los precios suben hasta reflejar la calidad',
+  'No hay efecto sobre la calidad media',
+  'Si no se distinguen calidades, se paga por la media y la buena calidad sale del mercado (el problema de los «cacharros»).')
+C('¿Qué es el greenwashing?',
+  'Presentar como respetuoso con el medio ambiente un producto o empresa que no lo es tanto',
+  'Lavar los productos con agua reciclada',
+  'Un tipo de impuesto ambiental',
+  'Una certificación oficial de la UE',
+  'Explota la información asimétrica; la respuesta son las ecoetiquetas verificadas y la regulación de las alegaciones.')
+C('¿Qué es un fallo del Estado en materia ambiental?',
+  'Una intervención pública que empeora la asignación, como subvencionar combustibles fósiles',
+  'Que el Estado no exista',
+  'Cualquier impuesto ambiental',
+  'Que el Estado sea propietario de recursos naturales',
+  'También la captura del regulador, el cortoplacismo electoral o la falta de información.')
+C('¿Qué efecto tiene una subvención al gasóleo agrícola desde el punto de vista ambiental?',
+  'Abarata el uso del combustible por debajo de su coste social y aumenta las emisiones',
+  'Reduce las emisiones, porque mejora la productividad',
+  'No tiene efecto ambiental',
+  'Corrige una externalidad positiva',
+  'Es una subvención perjudicial para el medio ambiente: va en sentido contrario a la internalización.')
+C('Un parque natural se congestiona en verano. ¿Qué tipo de bien es en esos días?',
+  'Rival, porque cada visitante adicional reduce la calidad de la visita de los demás',
+  'No rival en todo momento',
+  'Un bien privado puro',
+  'Un bien sin valor económico',
+  'La no rivalidad desaparece con la congestión; un precio o un cupo en temporada alta puede ser eficiente.')
+C('¿Qué externalidad se produce cuando un conductor entra en una carretera congestionada?',
+  'Aumenta el tiempo de viaje de todos los demás conductores, coste que no tiene en cuenta',
+  'Ninguna, porque paga los impuestos del combustible',
+  'Una externalidad positiva por la recaudación',
+  'Una externalidad pecuniaria',
+  'Es una externalidad de congestión; los peajes urbanos (Londres, Estocolmo) intentan internalizarla.')
+C('Una central térmica contamina una zona con población de renta baja. ¿Qué cuestión plantea además de la eficiencia?',
+  'De justicia ambiental: el reparto desigual de los daños',
+  'De competencia, porque la central es un monopolio',
+  'De información asimétrica',
+  'Ninguna, si la central es eficiente',
+  'Los costes ambientales suelen recaer en grupos con menos poder; la eficiencia no lo corrige.')
+C('¿Qué externalidad tienen los fumadores en espacios cerrados compartidos?',
+  'Externalidad negativa de consumo',
+  'Externalidad negativa de producción',
+  'Externalidad positiva de consumo',
+  'Externalidad pecuniaria',
+  'El consumo de unos daña la salud de otros sin compensación.')
+C('¿Qué externalidad genera la vacunación?',
+  'Positiva de consumo: protege también a quien no se vacuna',
+  'Negativa de consumo',
+  'Positiva de producción',
+  'No genera externalidad',
+  'El beneficio social supera al privado: sin intervención, la vacunación sería inferior a la óptima.')
+C('En presencia de una externalidad positiva, ¿qué política podría acercar al óptimo?',
+  'Una subvención igual al beneficio externo marginal en el óptimo',
+  'Un impuesto igual al beneficio externo',
+  'Un precio máximo',
+  'Una prohibición',
+  'La subvención pigouviana iguala beneficio privado y social.')
+C('¿Qué se entiende por internalizar una externalidad?',
+  'Hacer que quien la genera tenga en cuenta su coste o beneficio externo en sus decisiones',
+  'Prohibir la actividad que la genera',
+  'Trasladar la actividad dentro de un edificio',
+  'Compensar siempre a las víctimas',
+  'Puede hacerse con impuestos, permisos, negociación, fusión de las partes o regulación.')
+C('Una empresa compra la piscifactoría a la que contaminaba. ¿Qué ocurre con la externalidad?',
+  'Se internaliza: el daño a la piscifactoría pasa a ser un coste de la propia empresa',
+  'Desaparece la contaminación',
+  'Aumenta la contaminación',
+  'Se convierte en un bien público',
+  'Al integrar ambas actividades, la empresa maximiza el beneficio conjunto y tiene en cuenta el daño.')
+C('¿Por qué los mercados infraproveen biodiversidad?',
+  'Porque muchos de sus beneficios son no rivales y no excluibles, como el valor de existencia',
+  'Porque la biodiversidad no tiene valor',
+  'Porque su demanda es perfectamente elástica',
+  'Porque su coste de producción es cero',
+  'Quien conserva no puede cobrar a todos los que se benefician.')
+C('¿Qué diferencia hay entre una externalidad unidireccional y una recíproca?',
+  'En la unidireccional un agente perjudica a otro; en la recíproca, cada usuario perjudica a los demás, como en la congestión',
+  'La recíproca es siempre positiva',
+  'La unidireccional afecta a muchos agentes',
+  'No hay diferencia económica',
+  'En los comunes y la congestión, todos son a la vez causantes y víctimas.')
+C('¿Por qué la contaminación transfronteriza es difícil de corregir?',
+  'Porque el país que contamina no soporta todo el daño y no hay una autoridad que imponga la corrección',
+  'Porque no se puede medir',
+  'Porque solo afecta al país emisor',
+  'Porque los países vecinos no se preocupan',
+  'Requiere acuerdos internacionales voluntarios, con incentivos al polizón.')
+C('¿Qué ocurre con la producción de un bien si los costes externos marginales son crecientes y no se corrigen?',
+  'El exceso de producción genera una pérdida de eficiencia que crece más que proporcionalmente con la cantidad',
+  'La pérdida de eficiencia es constante',
+  'No hay pérdida si la demanda es elástica',
+  'La producción es inferior a la óptima',
+  'Con daño marginal creciente, cada unidad extra añade más daño que la anterior.')
+C('¿Qué afirmación sobre los recursos de propiedad común es INCORRECTA?',
+  'Su sobreexplotación se debe siempre a que sus usuarios ignoran que son limitados',
+  'Son rivales',
+  'Pueden gestionarse con éxito mediante reglas comunitarias',
+  'El acceso libre tiende a disipar la renta del recurso',
+  'La sobreexplotación ocurre aunque se sepa: es un problema de incentivos, no de conocimiento.')
+C('¿Qué significa que la información científica sobre un daño ambiental sea incierta para el análisis de externalidades?',
+  'Que el coste externo marginal se conoce con error, lo que complica fijar la corrección óptima',
+  'Que no hay externalidad',
+  'Que la externalidad es positiva',
+  'Que el mercado es eficiente',
+  'La incertidumbre no elimina la externalidad; justifica precaución y revisión de las políticas.')
+C('Un hogar instala placas solares y vende excedentes a la red. Sus vecinos se benefician de menos contaminación local. ¿Qué tipo de efecto es?',
+  'Una externalidad positiva',
+  'Una externalidad negativa',
+  'Un bien privado',
+  'Un efecto pecuniario',
+  'Reduce emisiones de otras fuentes sin que el hogar cobre por ese beneficio.')
+C('¿Qué tienen en común las externalidades y los bienes públicos?',
+  'En ambos, parte de los costes o beneficios no se reflejan en el precio que guía las decisiones',
+  'Ambos son siempre positivos',
+  'Ambos son excluibles',
+  'Ambos los proveen eficientemente los mercados',
+  'Un bien público puede verse como una externalidad positiva extrema.')
+N('Tres comunidades valoran una mejora del aire: 30, 50 y 20 € por unidad de mejora, constantes. El coste marginal de la mejora es 60 €. ¿Es eficiente la mejora?',
+  'Sí: la valoración conjunta es 100 €, superior a 60 €', 'No: ninguna comunidad la valora por encima de 60 €',
+  'Solo para la segunda comunidad, que la valora en 50 €', 'No: la valoración media es 33,3 €, inferior a 60 €',
+  'En un bien público se suman las valoraciones: 30 + 50 + 20 = 100 > 60.', 100)
+C('¿Qué propone Hardin como soluciones a la tragedia de los comunes y qué matizó después la literatura?',
+  'Privatización o regulación estatal; Ostrom añadió la gestión comunitaria',
+  'Solo la gestión comunitaria; luego se propuso privatizar',
+  'Prohibir el uso; luego se propuso permitirlo',
+  'Impuestos; luego se propusieron subvenciones',
+  'El diagnóstico de Hardin confunde propiedad común con acceso libre.')
+C('Si un recurso pesquero pasa de acceso libre a cuotas individuales transferibles, ¿qué cabe esperar?',
+  'Menos esfuerzo pesquero y recuperación de la renta del recurso',
+  'Más barcos',
+  'La desaparición de los pescadores',
+  'Mayor sobrepesca',
+  'Cada titular tiene un derecho sobre una parte de la captura total y se reduce la carrera por pescar.')
+C('¿Por qué la contaminación del aire de una ciudad es a la vez una externalidad y un «mal» público?',
+  'Porque la sufren todos sin poder excluirse y su efecto sobre uno no reduce el de otros',
+  'Porque la produce el sector público',
+  'Porque se paga con impuestos',
+  'Porque es un bien de club',
+  'El aire contaminado es no rival y no excluible: un «mal público».')
+C('¿Qué es la externalidad intergeneracional?',
+  'Un coste que la generación actual impone a las futuras, que no pueden negociar',
+  'Una externalidad entre familiares',
+  'Un beneficio que las generaciones futuras dejan a las actuales',
+  'El coste de la educación',
+  'El agotamiento de recursos o la acumulación de CO₂ trasladan costes a quienes aún no existen.')
+C('¿Qué sucede en un mercado con una externalidad negativa si la demanda es perfectamente inelástica?',
+  'La cantidad no cambia al internalizar; el impuesto solo encarece el bien y recauda',
+  'La pérdida de eficiencia es máxima',
+  'El impuesto reduce mucho la cantidad',
+  'El mercado ya es eficiente',
+  'Si los consumidores no reducen la cantidad, la corrección por precio no cambia las emisiones (salvo por tecnología).')
+C('¿Qué ventaja tiene la definición de derechos de propiedad para un recurso común?',
+  'Da al titular incentivos para conservar el recurso, porque se queda con su valor futuro',
+  'Elimina la necesidad de cualquier regulación',
+  'Garantiza siempre un resultado equitativo',
+  'Hace que el recurso sea no rival',
+  'Pero no basta si el recurso tiene valores no de mercado (biodiversidad) que el propietario no recibe.')
+C('Un estudio estima que el daño marginal de una tonelada de CO₂ es de 190 dólares. ¿Qué concepto económico es?',
+  'El coste social del carbono',
+  'El precio de mercado del carbono',
+  'El coste marginal de reducción',
+  'El excedente del productor',
+  'Estima el daño actualizado de emitir una tonelada más; sirve de referencia para impuestos y evaluación.')
+C('¿Qué indica que el coste social del carbono sea mucho mayor que el precio de los derechos de emisión?',
+  'Que la externalidad está solo parcialmente internalizada',
+  'Que el mercado de derechos es eficiente',
+  'Que las emisiones están por debajo del óptimo',
+  'Que el coste social del carbono está mal calculado',
+  'Si el precio pagado es inferior al daño marginal, se emite por encima del óptimo.')
